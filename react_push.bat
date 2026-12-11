@@ -1,16 +1,9 @@
-@echo off
-cd /d "%~dp0"
 
-echo ==============================
-echo   GitHub Auto Push
-echo ==============================
+@echo off
+cd /d "D:\vala_Prajit\React"
 
 git add .
-git commit -m "Auto update"
-git push
+git commit -m "Update React"
+git push origin main
 
-echo.
-echo ==============================
-echo   Done!
-echo ==============================
 pause
